@@ -3,6 +3,7 @@ name = "powerbread-tui"
 version = "0.1.0"
 edition = "2024"
 description = "Terminal power monitor for the XIAO PowerBread"
+license = "MIT"
 publish = false
 
 [dependencies]

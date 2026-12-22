@@ -96,3 +96,7 @@ the simulator's own addition to the protocol. While idle, the simulator answers 
 - `sim/host`: the PC version, on a pseudo-terminal.
 - `sim/pico`: the firmware.
 - `sim/tests`: unit tests, and end-to-end tests with a separate Python implementation of the protocol.
+
+## License
+
+[MIT](LICENSE)
